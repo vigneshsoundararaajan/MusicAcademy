@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3f2413;
+    background: #f7edcf;
+}
+
+header {
+    background: #6f1d2b;
+    color: #fff4ca;
+    min-height: 150px;
+    padding: 14px 24px;
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    align-items: center;
+    text-align: center;
+    border-bottom: 5px solid #c79a45;
+    box-shadow: 0 3px 12px rgba(63, 36, 19, 0.25);
+}
+
+header h1 {
+    grid-column: 2;
+    margin: 8px 0 6px;
+    font-size: clamp(24px, 4vw, 38px);
+    letter-spacing: 1px;
+}
+
+.header-logo {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: 2px solid #d6b35c;
+    border-radius: 4px;
+    background: #fff4ca;
+}
+
+nav {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+    margin-top: 4px;
+}
+
+nav a {
+    color: #fff4ca;
+    text-decoration: none;
+    font-size: 17px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #d6b35c;
+    border-color: #d6b35c;
+}
+
+section {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 50px;
+    background: #fffaf0;
+    border: 1px solid #d8c18b;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(111, 29, 43, 0.08);
+}
+
+h2,
+h3,
+h4 {
+    color: #6f1d2b;
+}
+
+h2 {
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #c79a45;
+}
+
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.about-sidebar {
+    flex: 0 0 190px;
+}
+
+.guru-photo-frame {
+    position: relative;
+    width: 190px;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 3px solid #c79a45;
+    border-radius: 6px;
+    box-shadow: 0 5px 14px rgba(111, 29, 43, 0.16);
+}
+
+.guru-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+}
+
+.guru-details {
+    min-width: 0;
+    flex: 1;
+    line-height: 1.7;
+}
+
+.guru-intro {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.about-gallery {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 2px solid #c79a45;
+}
+
+.about-contact {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 2px solid #c79a45;
+}
+
+.about-contact h3 {
+    margin-bottom: 10px;
+}
+
+.about-gallery h3 {
+    margin-bottom: 10px;
+}
+
+.about-gallery .social-links {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about-contact .contact-links {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about-highlights {
+    margin-top: 20px;
+}
+
+.about-topic {
+    padding: 0 0 14px 14px;
+    border-left: 3px solid #c79a45;
+}
+
+.about-topic + .about-topic {
+    margin-top: 16px;
+}
+
+.about-topic h4 {
+    margin-bottom: 4px;
+    font-size: 18px;
+}
+
+.about-topic p + p {
+    margin-top: 6px;
+    color: #68452e;
+    font-size: 15px;
+}
+
+#classes .about-topic p {
+    font-size: 17px;
+}
+
+.social-links,
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.social-link,
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #6f1d2b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.social-link:hover,
+.social-link:focus-visible,
+.contact-link:hover,
+.contact-link:focus-visible {
+    color: #a36518;
+    text-decoration: underline;
+}
+
+.social-icon,
+.contact-icon {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 auto;
+}
+
+.instagram-icon {
+    fill: none;
+    stroke: #a52b62;
+    stroke-width: 2;
+}
+
+.instagram-icon .icon-dot {
+    fill: #a52b62;
+    stroke: none;
+}
+
+.youtube-icon {
+    fill: #d71920;
+}
+
+.youtube-icon .play-icon {
+    fill: #fffaf0;
+}
+
+.mail-icon {
+    fill: none;
+    stroke: #6f1d2b;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.whatsapp-icon {
+    fill: #218c57;
+}
+
+#classes,
+#gallery,
+#contact {
+    scroll-margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    header {
+        min-height: 120px;
+        grid-template-columns: 120px 1fr;
+        column-gap: 12px;
+        padding: 12px 16px;
+    }
+
+    .header-logo {
+        width: 110px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        margin: 18px 16px;
+        padding: 32px 20px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-sidebar {
+        width: 190px;
+        flex-basis: auto;
+        align-self: center;
+    }
+
+}
