@@ -99,6 +99,7 @@ h2 {
 
 .about-sidebar {
     flex: 0 0 190px;
+    min-width: 0;
 }
 
 .guru-photo-frame {
@@ -214,6 +215,17 @@ h2 {
     text-decoration: underline;
 }
 
+.about-contact .contact-link[href^="mailto"] {
+    align-items: flex-start;
+    max-width: 100%;
+}
+
+.about-contact .contact-link[href^="mailto"] span {
+    min-width: 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
 .social-icon,
 .contact-icon {
     width: 30px;
@@ -258,6 +270,54 @@ h2 {
     scroll-margin-top: 20px;
 }
 
+.classes-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 32px;
+    row-gap: 0;
+    align-items: stretch;
+}
+
+.classes-layout h2 {
+    margin-bottom: 20px;
+}
+
+.classes-heading {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.family-legacy-heading {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.classes-layout .about-highlights {
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.family-legacy {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.family-legacy img {
+    display: block;
+    width: 100%;
+    max-width: 384px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
 @media (max-width: 700px) {
     header {
         min-height: 120px;
@@ -288,6 +348,43 @@ h2 {
         width: 190px;
         flex-basis: auto;
         align-self: center;
+    }
+
+    .classes-layout {
+        grid-template-columns: 1fr;
+        row-gap: 0;
+    }
+
+    .classes-heading,
+    .classes-layout .about-highlights,
+    .family-legacy-heading,
+    .family-legacy {
+        grid-column: 1;
+    }
+
+    .classes-heading {
+        grid-row: 1;
+    }
+
+    .classes-layout .about-highlights {
+        grid-row: 2;
+    }
+
+    .family-legacy-heading {
+        grid-row: 3;
+    }
+
+    .family-legacy {
+        grid-row: 4;
+    }
+
+    .family-legacy img {
+        height: auto;
+        object-fit: contain;
+    }
+
+    .classes-layout .family-legacy-heading {
+        margin-top: 24px;
     }
 
 }
